@@ -7,6 +7,11 @@ const config = {
   fallbackLocale: "en",
   loaders: [
     {
+      locale: "ko",
+      namespace: "",
+      loader: async () => (await import("./ko.json")).default,
+    },
+    {
       locale: "en",
       namespace: "",
       loader: async () => (await import("./en.json")).default,
