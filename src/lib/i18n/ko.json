@@ -1,63 +1,63 @@
 {
   "error": {
     "cause": {
-      "po_token_required": "YouTube is blocking this download right now.",
-      "sabr_only": "YouTube only offered streams this player cannot save yet.",
-      "rate_limited": "The site is rate-limiting downloads from your connection.",
-      "disk_full": "There is no space left on the download disk.",
-      "needs_login": "This one needs your login.",
-      "tls_fingerprint": "The site refused the connection. Try the built-in browser.",
-      "extractor_outdated": "This site changed and the downloader needs an update."
+      "po_token_required": "현재 YouTube에서 이 다운로드를 차단하고 있습니다.",
+      "sabr_only": "YouTube가 현재 저장할 수 없는 스트림만 제공했습니다.",
+      "rate_limited": "사이트에서 현재 연결의 요청을 제한하고 있습니다.",
+      "disk_full": "다운로드 디스크의 공간이 부족합니다.",
+      "needs_login": "로그인이 필요합니다.",
+      "tls_fingerprint": "사이트에서 연결을 거부했습니다. 내장 브라우저를 사용해 보세요.",
+      "extractor_outdated": "사이트가 변경되어 다운로드 엔진 업데이트가 필요합니다."
     },
     "remedy": {
-      "retry": "Try again",
-      "update_ytdlp": "Update and retry",
-      "pot_guide": "Open the PO token guide",
-      "use_nightly": "Use the test version and retry",
-      "already_newest": "yt-dlp is already the newest stable version. Fixes for a site that changed often reach its test version first, which comes out almost every day."
+      "retry": "다시 시도",
+      "update_ytdlp": "업데이트 후 다시 시도",
+      "pot_guide": "PO 토큰 안내 열기",
+      "use_nightly": "테스트 버전으로 다시 시도",
+      "already_newest": "yt-dlp는 이미 최신 안정 버전입니다. 변경된 사이트에 대한 수정은 거의 매일 배포되는 테스트 버전에 먼저 적용되는 경우가 많습니다."
     }
   },
   "confirm_close": {
-    "title": "Downloads in progress",
-    "message": "You have {{count}} active download(s). Closing now will cancel them.",
-    "cancel": "Keep running",
-    "confirm": "Close anyway"
+    "title": "다운로드 진행 중",
+    "message": "진행 중인 다운로드가 {{count}}개 있습니다. 지금 닫으면 다운로드가 취소됩니다.",
+    "cancel": "계속 실행",
+    "confirm": "그래도 닫기"
   },
   "legal": {
-    "title": "Use OmniGet responsibly",
-    "body_paragraph_1": "OmniGet is a tool to download media you are entitled to access. You are responsible for respecting the copyright and terms of service of every platform you download from.",
-    "body_paragraph_2": "By continuing you acknowledge the following:",
-    "rule_copyright": "I will only download content that I own, have a licence for, or that is explicitly free to reuse.",
-    "rule_tos": "I will respect the terms of service of the source platform.",
-    "rule_personal_use": "I understand this tool is provided as-is and the maintainers are not responsible for misuse.",
-    "acknowledge": "I understand"
+    "title": "OmniGet을 책임감 있게 사용하세요",
+    "body_paragraph_1": "OmniGet은 정당한 접근 권한이 있는 미디어를 다운로드하는 도구입니다. 다운로드하는 모든 플랫폼의 저작권과 서비스 약관을 준수할 책임은 사용자에게 있습니다.",
+    "body_paragraph_2": "계속 진행하면 다음 사항을 확인하고 동의하는 것입니다.",
+    "rule_copyright": "직접 소유하거나 라이선스를 보유했거나 재사용이 명시적으로 허용된 콘텐츠만 다운로드하겠습니다.",
+    "rule_tos": "원본 플랫폼의 서비스 약관을 준수하겠습니다.",
+    "rule_personal_use": "이 도구는 현재 상태 그대로 제공되며, 오용에 대한 책임은 개발 및 유지관리자에게 없음을 이해합니다.",
+    "acknowledge": "확인했습니다"
   },
   "recovery": {
-    "reselect_title": "Couldn’t resume these downloads",
-    "reselect_message": "Add these links again and check the selected items and schedule before starting. OmniGet kept your downloaded files.",
-    "title": "Unfinished downloads",
-    "message": "OmniGet found {{count}} download(s) that didn't finish last session. Would you like to resume them?",
-    "more": "and {{count}} more...",
-    "restore": "Resume downloads",
-    "discard": "Discard",
-    "restored": "{{count}} download(s) resumed",
-    "reconciled": "{{count}} interrupted download(s) checked without downloading again",
-    "attention": "{{count}} need your attention in Downloads",
-    "nothing": "Nothing was resumed"
+    "reselect_title": "다운로드를 재개할 수 없습니다",
+    "reselect_message": "링크를 다시 추가하고 시작하기 전에 선택 항목과 일정을 확인하세요. OmniGet은 이미 다운로드한 파일을 보존했습니다.",
+    "title": "완료되지 않은 다운로드",
+    "message": "OmniGet에서 지난 세션에 완료되지 않은 다운로드 {{count}}개를 찾았습니다. 재개할까요?",
+    "more": "외 {{count}}개…",
+    "restore": "다운로드 재개",
+    "discard": "삭제",
+    "restored": "다운로드 {{count}}개를 재개했습니다.",
+    "reconciled": "중단된 다운로드 {{count}}개를 다시 다운로드하지 않고 확인했습니다.",
+    "attention": "{{count}}개 항목을 다운로드 화면에서 확인해야 합니다.",
+    "nothing": "재개한 항목이 없습니다."
   },
   "shortcuts": {
-    "title": "Keyboard shortcuts",
-    "section_application": "Application",
-    "section_downloads": "Downloads",
-    "section_navigation": "Navigation",
-    "paste_url": "Paste URL and download",
-    "show_shortcuts": "Show this dialog",
-    "open_settings": "Open settings",
-    "search_settings": "Search settings",
-    "start_download": "Start download",
-    "cancel_dialog": "Close dialog or cancel",
-    "nav_home": "Go to Home",
-    "nav_downloads": "Go to Downloads"
+    "title": "키보드 단축키",
+    "section_application": "앱",
+    "section_downloads": "다운로드",
+    "section_navigation": "탐색",
+    "paste_url": "URL 붙여넣고 다운로드",
+    "show_shortcuts": "이 대화상자 표시",
+    "open_settings": "설정 열기",
+    "search_settings": "설정 검색",
+    "start_download": "다운로드 시작",
+    "cancel_dialog": "대화상자 닫기 또는 취소",
+    "nav_home": "홈으로 이동",
+    "nav_downloads": "다운로드로 이동"
   },
   "league": {
     "cd_title": "Enemy cooldowns",
@@ -1140,27 +1140,27 @@
     "show_tools": "도구 표시"
   },
   "command_palette": {
-    "open": "Go to…",
-    "empty": "No results",
-    "navigate": "navigate",
-    "select": "select",
-    "group_nav": "Navigate",
-    "group_action": "Actions",
-    "action_paste": "Paste URL from clipboard",
-    "search_trigger": "Search…",
-    "search_shortcut_hint": "Search pages, courses, tools, settings, or actions…",
-    "suggested": "Suggested",
-    "group_settings": "Settings",
-    "group_downloads": "Downloads",
-    "try_download_url": "Download URL on Home",
-    "search_youtube": "Search YouTube for “{{query}}”",
-    "action_toggle_mode": "Switch light / dark mode",
-    "action_theme_switch": "Apply {{name}} theme",
-    "action_open_folder": "Open downloads folder",
-    "action_open_extension": "Connect browser extension",
-    "action_open_mcp": "Connect AI agent (MCP)",
-    "action_toggle_clipboard": "Toggle clipboard watch",
-    "empty_hint": "Try “udemy”, “whatsapp”, “subtitles”, “cookies”, or “theme”."
+    "open": "이동…",
+    "empty": "검색 결과가 없습니다.",
+    "navigate": "이동",
+    "select": "선택",
+    "group_nav": "탐색",
+    "group_action": "작업",
+    "action_paste": "클립보드의 URL 붙여넣기",
+    "search_trigger": "검색…",
+    "search_shortcut_hint": "페이지, 강의, 도구, 설정 또는 작업 검색…",
+    "suggested": "추천",
+    "group_settings": "설정",
+    "group_downloads": "다운로드",
+    "try_download_url": "홈에서 URL 다운로드",
+    "search_youtube": "YouTube에서 “{{query}}” 검색",
+    "action_toggle_mode": "라이트 / 다크 모드 전환",
+    "action_theme_switch": "{{name}} 테마 적용",
+    "action_open_folder": "다운로드 폴더 열기",
+    "action_open_extension": "브라우저 확장 프로그램 연결",
+    "action_open_mcp": "AI 에이전트(MCP) 연결",
+    "action_toggle_clipboard": "클립보드 감시 전환",
+    "empty_hint": "“udemy”, “whatsapp”, “subtitles”, “cookies” 또는 “theme”을 검색해 보세요."
   },
   "home": {
     "inspector_title": "다운로드 옵션",
@@ -2006,39 +2006,39 @@
     "clear_filter": "Show all downloads"
   },
   "toast": {
-    "download_complete": "Done! {{name}} is in your folder",
-    "clipboard_url_detected": "Link detected! Paste to download",
-    "clipboard_empty": "Clipboard is empty",
-    "auto_download_started": "Auto-download started",
-    "external_url_ready": "URL received and ready to download",
-    "external_url_queued": "Download added from the Chrome extension",
-    "file_copied_to_clipboard": "File copied to clipboard",
-    "hotkey_queued": "Link from the clipboard added to downloads",
-    "hotkey_already_queued": "That link is already in your downloads",
-    "hotkey_not_a_url": "The clipboard has no link to download",
-    "hotkey_clipboard_error": "Could not read the clipboard",
-    "hotkey_unsupported": "Could not download the link in the clipboard",
-    "hotkey_permission": "The global hotkey needs Accessibility permission: System Settings > Privacy & Security > Accessibility",
-    "download_complete_title": "Download complete",
-    "download_error_title": "Download failed"
+    "download_complete": "완료! {{name}} 파일이 폴더에 저장되었습니다.",
+    "clipboard_url_detected": "링크를 찾았습니다. 붙여넣어 다운로드하세요.",
+    "clipboard_empty": "클립보드가 비어 있습니다.",
+    "auto_download_started": "자동 다운로드를 시작했습니다.",
+    "external_url_ready": "URL을 받았습니다. 다운로드할 준비가 되었습니다.",
+    "external_url_queued": "Chrome 확장 프로그램에서 다운로드를 추가했습니다.",
+    "file_copied_to_clipboard": "파일을 클립보드에 복사했습니다.",
+    "hotkey_queued": "클립보드의 링크를 다운로드 목록에 추가했습니다.",
+    "hotkey_already_queued": "해당 링크는 이미 다운로드 목록에 있습니다.",
+    "hotkey_not_a_url": "클립보드에 다운로드할 링크가 없습니다.",
+    "hotkey_clipboard_error": "클립보드를 읽을 수 없습니다.",
+    "hotkey_unsupported": "클립보드의 링크를 다운로드할 수 없습니다.",
+    "hotkey_permission": "전역 단축키를 사용하려면 손쉬운 사용 권한이 필요합니다: 시스템 설정 > 개인정보 보호 및 보안 > 손쉬운 사용",
+    "download_complete_title": "다운로드 완료",
+    "download_error_title": "다운로드 실패"
   },
   "reencode": {
-    "title": "Re-encode video",
-    "action_label": "Re-encode (compress)",
-    "codec_legend": "Codec",
+    "title": "동영상 다시 인코딩",
+    "action_label": "다시 인코딩(압축)",
+    "codec_legend": "코덱",
     "codec_hevc_title": "HEVC / H.265",
-    "codec_hevc_desc": "Best balance of quality and file size. Plays on most modern devices.",
+    "codec_hevc_desc": "화질과 파일 크기의 균형이 가장 좋습니다. 대부분의 최신 기기에서 재생됩니다.",
     "codec_h264_title": "H.264 / AVC",
-    "codec_h264_desc": "Best compatibility. Plays everywhere, files are larger.",
+    "codec_h264_desc": "호환성이 가장 좋습니다. 거의 모든 기기에서 재생되지만 파일 크기가 큽니다.",
     "codec_av1_title": "AV1",
-    "codec_av1_desc": "Smallest files, slowest encode. Best for storage if device supports it.",
-    "tag_recommended": "recommended",
-    "replace_title": "Replace original file",
-    "replace_desc": "If the new file is smaller, swap it in place. Original is removed after success.",
-    "start": "Re-encode",
-    "encoding": "Encoding…",
-    "toast_done": "Saved {{saved}} ({{pct}}%) using {{encoder}}",
-    "toast_replaced": "Replaced original. Saved {{saved}} ({{pct}}%) using {{encoder}}"
+    "codec_av1_desc": "파일 크기는 가장 작지만 인코딩이 느립니다. 기기가 지원한다면 저장 공간 절약에 적합합니다.",
+    "tag_recommended": "추천",
+    "replace_title": "원본 파일 교체",
+    "replace_desc": "새 파일이 더 작으면 원본을 교체합니다. 성공한 뒤 원본 파일은 삭제됩니다.",
+    "start": "다시 인코딩",
+    "encoding": "인코딩 중…",
+    "toast_done": "{{encoder}} 사용: {{saved}} 절약({{pct}}%)",
+    "toast_replaced": "원본을 교체했습니다. {{encoder}} 사용: {{saved}} 절약({{pct}}%)"
   },
   "settings": {
     "general": {
@@ -3180,66 +3180,66 @@
   },
   "about": {
     "tab": {
-      "overview": "About",
-      "terms": "Terms",
-      "project": "Project",
-      "changelog": "Changelog",
-      "debug": "Debug info",
-      "roadmap": "Roadmap"
+      "overview": "개요",
+      "terms": "약관",
+      "project": "프로젝트",
+      "changelog": "변경 내역",
+      "debug": "디버그 정보",
+      "roadmap": "로드맵"
     },
     "debug": {
-      "title": "Debug info",
-      "description": "Environment details to paste in a bug report. Does not include any secrets.",
-      "copy_button": "Copy to clipboard",
-      "copied_short": "Copied",
-      "copied": "Debug info copied to clipboard",
-      "copy_failed": "Could not copy to clipboard"
+      "title": "디버그 정보",
+      "description": "버그 신고에 첨부할 환경 정보입니다. 비밀 정보는 포함되지 않습니다.",
+      "copy_button": "클립보드에 복사",
+      "copied_short": "복사됨",
+      "copied": "디버그 정보를 클립보드에 복사했습니다.",
+      "copy_failed": "클립보드에 복사하지 못했습니다."
     },
-    "debug_disabled_redirect": "Debug page is hidden. Enable it in Settings → Advanced → Diagnostics.",
-    "card_changelog_title": "What's new",
-    "card_changelog_desc": "Release notes for every version.",
-    "card_project_title": "The project",
-    "card_project_desc": "Roadmap, philosophy and how to contribute.",
-    "card_terms_title": "Terms & ethics",
-    "card_terms_desc": "What OmniGet expects from you, and what you can expect back.",
-    "description": "Download media from supported sites, manage your files and work with AI agents on your desktop. Free and open source.",
-    "terms_title": "terms of use",
-    "terms_text": "OmniGet is provided as is and we make no guarantees. the app makes it easier to download content that's publicly available on the internet, but we take zero responsibility for what you download or what you do with it. by using OmniGet, you agree to that.",
-    "legal_title": "legal basis",
-    "legal_text": "personal use of OmniGet is supported by Article 184, §4 of the Brazilian Penal Code, which says that copying a work for your own private use, in a single copy, without any profit intent, is not a crime. that said, this doesn't mean you can distribute, resell, or use downloaded content commercially. copyright law still applies in civil matters.",
-    "responsibility_title": "user responsibility",
-    "responsibility_text": "you (the user) are responsible for what you do with OmniGet and the content you get through it. respect copyright and each platform's terms of service. always credit the original creators. don't use it for anything illegal or commercial that violates someone else's rights. if you're using content for education, cite your sources.",
+    "debug_disabled_redirect": "디버그 페이지가 숨겨져 있습니다. 설정 → 고급 → 진단에서 활성화하세요.",
+    "card_changelog_title": "새로운 기능",
+    "card_changelog_desc": "모든 버전의 릴리스 노트입니다.",
+    "card_project_title": "프로젝트",
+    "card_project_desc": "로드맵, 철학 및 기여 방법을 확인하세요.",
+    "card_terms_title": "약관 및 윤리",
+    "card_terms_desc": "OmniGet이 사용자에게 기대하는 사항과 사용자가 기대할 수 있는 사항입니다.",
+    "description": "지원 사이트의 미디어를 다운로드하고 파일을 관리하며 데스크톱에서 AI 에이전트와 함께 작업하세요. 무료 오픈 소스입니다.",
+    "terms_title": "이용 약관",
+    "terms_text": "OmniGet은 있는 그대로 제공되며 어떠한 보증도 하지 않습니다. 이 앱은 인터넷에 공개된 콘텐츠를 더 쉽게 다운로드하도록 돕지만, 다운로드한 콘텐츠나 그 사용 방식에 대한 책임은 지지 않습니다. OmniGet을 사용하면 이에 동의하는 것입니다.",
+    "legal_title": "법적 근거",
+    "legal_text": "OmniGet의 개인적 사용은 브라질 형법 제184조 제4항에 근거합니다. 해당 조항은 영리 목적 없이 개인적으로 사용할 목적으로 저작물을 한 부 복제하는 행위를 범죄로 보지 않습니다. 그렇다고 다운로드한 콘텐츠를 배포, 재판매하거나 상업적으로 이용할 수 있다는 뜻은 아닙니다. 민사상 저작권법은 여전히 적용됩니다.",
+    "responsibility_title": "사용자 책임",
+    "responsibility_text": "OmniGet과 이를 통해 얻은 콘텐츠의 사용에 대한 책임은 사용자에게 있습니다. 저작권과 각 플랫폼의 서비스 약관을 준수하고 원작자를 항상 표시하세요. 불법적인 용도나 타인의 권리를 침해하는 상업적 용도로 사용하지 마세요. 교육 목적으로 콘텐츠를 사용한다면 출처를 인용하세요.",
     "mascot_title": "Loop",
-    "mascot_text": "Loop is OmniGet's mascot, an expressive little creature that reacts to your downloads in real time. we want to keep Loop safe, so here are a few rules: you can make fan art of Loop freely, but you can't use his design or artworks commercially, in your own projects, or modify and redistribute the original artworks from the project.",
-    "license_title": "license",
-    "license_text": "OmniGet is open source and licensed under GPL-3.0. the source code is on GitHub. the \"OmniGet\" name, logo, and Loop are project trademarks and aren't covered by the code license.",
-    "star_button": "star on GitHub",
-    "star_description": "if you enjoy the project, leave a star!",
-    "version": "version",
-    "features_title": "what we've built so far",
-    "feature_platforms": "downloads from YouTube, Instagram, TikTok, X, Reddit, Twitch, Pinterest, Vimeo, Bluesky, Bilibili, Telegram and about 1,800 more sites through yt-dlp",
-    "feature_progress": "real-time download progress with ETA and speed",
-    "feature_mascot": "Loop, the mascot that reacts to your downloads",
-    "feature_themes": "Themes: System, Light and Dark, the OmniGet look, amber and orange workspace presets, Catppuccin, One Dark Pro, Dracula, NyxVamp and E-ink",
-    "feature_tech": "built with Tauri + Rust. fast and lightweight",
-    "tagline": "Your downloads and AI agents, in one place.",
-    "credit": "Made with love by tonho.wtf",
-    "technical_details": "Technical details",
-    "feature_i18n_count": "Available in {{count}} languages",
-    "wmb_credits_title": "System Cleaner credits",
-    "wmb_credits_body": "System Cleaner ships data and ideas from these open-source projects. Their licenses and the exact files are listed in THIRD_PARTY.md. The privacy.sexy source (AGPL-3.0) is at the link below.",
-    "wmb_credit_data": "data",
-    "wmb_credit_design": "design ported",
-    "wmb_credit_tool": "tool it runs",
-    "card_chat_title": "Community chat",
-    "card_chat_desc": "Ask questions, share tips or talk directly with the author.",
-    "card_roadmap_title": "Roadmap & ideas",
-    "card_roadmap_desc": "See what is being built next and suggest new features.",
-    "website_button": "Website"
+    "mascot_text": "Loop는 다운로드에 실시간으로 반응하는 OmniGet의 표정이 풍부한 작은 마스코트입니다. Loop를 보호하기 위한 몇 가지 규칙이 있습니다. 팬아트는 자유롭게 만들 수 있지만, Loop의 디자인이나 작품을 상업적으로 사용하거나 개인 프로젝트에 사용하거나 원본 작품을 수정해 재배포할 수는 없습니다.",
+    "license_title": "라이선스",
+    "license_text": "OmniGet은 GPL-3.0 라이선스를 따르는 오픈 소스 프로젝트입니다. 소스 코드는 GitHub에서 확인할 수 있습니다. “OmniGet” 이름과 로고, Loop는 프로젝트 상표이며 코드 라이선스의 적용 대상이 아닙니다.",
+    "star_button": "GitHub에서 별표 주기",
+    "star_description": "프로젝트가 마음에 드신다면 별표를 남겨 주세요!",
+    "version": "버전",
+    "features_title": "현재까지 구현된 기능",
+    "feature_platforms": "yt-dlp를 통해 YouTube, Instagram, TikTok, X, Reddit, Twitch, Pinterest, Vimeo, Bluesky, Bilibili, Telegram 및 약 1,800개 사이트에서 다운로드",
+    "feature_progress": "예상 완료 시간과 속도를 포함한 실시간 다운로드 진행률",
+    "feature_mascot": "다운로드에 반응하는 마스코트 Loop",
+    "feature_themes": "시스템, 라이트, 다크, OmniGet, 앰버 및 오렌지 워크스페이스 프리셋, Catppuccin, One Dark Pro, Dracula, NyxVamp, E-ink 테마",
+    "feature_tech": "Tauri와 Rust로 제작되어 빠르고 가볍습니다.",
+    "tagline": "다운로드와 AI 에이전트를 한곳에서.",
+    "credit": "tonho.wtf가 사랑을 담아 만들었습니다.",
+    "technical_details": "기술 세부 정보",
+    "feature_i18n_count": "{{count}}개 언어 지원",
+    "wmb_credits_title": "시스템 정리 도구 크레딧",
+    "wmb_credits_body": "시스템 정리 도구에는 다음 오픈 소스 프로젝트의 데이터와 아이디어가 포함되어 있습니다. 라이선스와 정확한 파일 목록은 THIRD_PARTY.md에 있습니다. privacy.sexy 소스(AGPL-3.0)는 아래 링크에서 확인할 수 있습니다.",
+    "wmb_credit_data": "데이터",
+    "wmb_credit_design": "디자인 이식",
+    "wmb_credit_tool": "실행 도구",
+    "card_chat_title": "커뮤니티 채팅",
+    "card_chat_desc": "질문하고 팁을 공유하거나 제작자와 직접 대화하세요.",
+    "card_roadmap_title": "로드맵 및 아이디어",
+    "card_roadmap_desc": "다음에 개발할 기능을 확인하고 새 기능을 제안하세요.",
+    "website_button": "웹사이트"
   },
   "changelog": {
-    "title": "What's New",
-    "empty": "No release notes available."
+    "title": "새로운 소식",
+    "empty": "사용할 수 있는 릴리스 노트가 없습니다."
   },
   "onboarding": {
     "next": "계속",
@@ -3297,8 +3297,8 @@
     }
   },
   "hints": {
-    "hotkey": "Global hotkey: automatically downloads the URL currently in your clipboard.",
-    "clipboard": "Detects URLs automatically when you copy a link and fills the link bar."
+    "hotkey": "전역 단축키: 현재 클립보드에 있는 URL을 자동으로 다운로드합니다.",
+    "clipboard": "링크를 복사하면 URL을 자동으로 감지해 링크 입력란에 채웁니다."
   },
   "common": {
     "cancel": "취소",
@@ -3493,11 +3493,11 @@
     "searching_hint": "Connecting to relay server..."
   },
   "ytdlp_missing_banner": {
-    "text": "The download engine is missing.",
-    "open_settings": "Open Settings",
-    "dismiss": "Dismiss",
-    "install": "Install now",
-    "installing": "Installing…"
+    "text": "다운로드 엔진이 없습니다.",
+    "open_settings": "설정 열기",
+    "dismiss": "닫기",
+    "install": "지금 설치",
+    "installing": "설치 중…"
   },
   "profile": {
     "title": "Local profile",
@@ -3585,8 +3585,8 @@
   },
   "mission": {
     "path": {
-      "err_absolute": "Type a full path, starting with / (or a drive like C:\\\\ on Windows).",
-      "folder_placeholder": "/path/to/folder"
+      "err_absolute": "슬래시(/) 또는 Windows 드라이브 문자(C:\\\\ 등)로 시작하는 전체 경로를 입력하세요.",
+      "folder_placeholder": "/경로/폴더"
     }
   },
   "mcp_connections": {
@@ -14469,11 +14469,11 @@
     "ai_confirm": "Apply organization"
   },
   "notifications": {
-    "button_label": "Notifications",
-    "title": "Notifications",
-    "clear_all": "Clear all",
-    "empty_title": "All caught up",
-    "empty_hint": "Completed downloads, errors, and alerts will show up here."
+    "button_label": "알림",
+    "title": "알림",
+    "clear_all": "모두 지우기",
+    "empty_title": "새 알림이 없습니다",
+    "empty_hint": "완료된 다운로드, 오류 및 알림이 여기에 표시됩니다."
   },
   "phoneApp": {
     "title": "Phone app",
@@ -14502,7 +14502,7 @@
     "revokedToast": "Phone removed."
   },
   "shell": {
-    "notifications": "Notifications"
+    "notifications": "알림"
   },
   "computers": {
     "title": "Control another PC",
